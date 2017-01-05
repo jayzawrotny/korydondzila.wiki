@@ -1,3 +1,6 @@
-# Welcome to the korydondzila wiki!
+## Table of Contents
 
-This wiki contains the instructions for updating this website.
+1. Getting started
+2. Where does it go?
+3. Building the assets
+4. Publishing to the web
