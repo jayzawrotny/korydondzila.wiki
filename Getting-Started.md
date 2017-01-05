@@ -20,4 +20,4 @@ Currently, korydondzila.com is a static site that is dynamically generated. In o
 
    Node should then install all the project dependencies listed in `package.json`
 
-If node finishes installing all the packages successfully you will have all you need to make changes to the site.
+If node finishes installing all the packages successfully you will have all you need to make changes to the site. Proceed to the making changes and compiling the assets page to continue.
