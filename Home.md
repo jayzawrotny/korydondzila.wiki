@@ -1,6 +1,6 @@
 ## Table of Contents
 
-1. Getting started
-2. Where does it go?
-3. Building the assets
-4. Publishing to the web
+1. [Getting started](Getting-Started)
+2. [Updating](Updating-the-Site)
+3. [Publishing to the web](Publishing)
+4. [Where does it go?](Where-Does-It-Go?)
